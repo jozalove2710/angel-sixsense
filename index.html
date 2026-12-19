@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f9eefc">
+  <title>Angel Sixsense | The Angel Menu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="reader" id="reader">
+    <header class="reader-header">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">✧</div>
+        <div>
+          <h1>Angel <em>Sixsense</em></h1>
+          <p>The Angel Menu</p>
+        </div>
+      </div>
+      <button type="button" class="icon-button fullscreen" id="fullscreen" title="แสดงเต็มหน้าจอ" aria-label="แสดงเต็มหน้าจอ">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path id="fullscreen-icon" d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4"/></svg>
+      </button>
+    </header>
+
+    <section class="book-area" aria-label="เมนูบริการ Angel Sixsense">
+      <div class="book-frame">
+        <div class="book" id="book" role="group" aria-label="หน้าหนังสือ">
+          <div class="page page-left" id="leftPage"><img id="leftImage" src="images/page-01.webp" alt="ปกเมนู Angel Sixsense" draggable="false"></div>
+          <div class="page page-right" id="rightPage"><img id="rightImage" src="images/page-02.webp" alt="คำถามเจาะจงและราคา" draggable="false"></div>
+          <div class="book-spine" aria-hidden="true"></div>
+          <div class="turn-sheet" id="turnSheet" aria-hidden="true" hidden>
+            <div class="sheet-face sheet-front"><img id="frontImage" alt="" draggable="false"><div class="sheet-shadow"></div></div>
+            <div class="sheet-face sheet-back"><img id="backImage" alt="" draggable="false"><div class="sheet-shadow"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="reader-footer">
+      <div class="navigation">
+        <button type="button" class="nav-button prev" id="prev" aria-label="ย้อนกลับ" disabled>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg>
+          <span>Previous</span>
+        </button>
+        <div class="position">
+          <span class="page-label">PAGE</span>
+          <div id="counter" class="counter" aria-live="polite" aria-atomic="true">01–02 <span>/ 08</span></div>
+          <div class="dots" id="dots" aria-label="เลือกหน้าหนังสือ"></div>
+        </div>
+        <button type="button" class="nav-button next" id="next" aria-label="หน้าถัดไป">
+          <span>Next</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+        </button>
+      </div>
+      <p class="reader-tip"><span aria-hidden="true">✦</span> <span id="tip">กดปุ่มลูกศรเพื่อพลิกหน้าหนังสือ</span></p>
+    </footer>
+  </main>
+  <script src="script.js" defer></script>
+</body>
+</html>
