@@ -2,16 +2,16 @@
   'use strict';
 
   // Add/reorder pages here. All images are bundled locally (no external service).
-  const pages = [
-    { src: 'images/page-01.webp', title: 'ปกเมนู Angel Sixsense' },
-    { src: 'images/page-02.webp', title: 'คำถามเจาะจงและราคา' },
-    { src: 'images/page-03.webp', title: 'Life Overview Angel' },
-    { src: 'images/page-04.webp', title: 'Love Angel Talking' },
-    { src: 'images/page-05.webp', title: 'Love Angel Single' },
-    { src: 'images/page-06.webp', title: 'Love Angel Couple' },
-    { src: 'images/page-07.webp', title: 'Work Angel' },
-    { src: 'images/page-08.webp', title: 'Money & Luck Angel' }
-  ];
+const pages = [
+    { src: './page-01.webp', title: 'ปกเมนู Angel Sixsense' },
+    { src: './page-02.webp', title: 'คำถามเจาะจงและราคา' },
+    { src: './page-03.webp', title: 'Life Overview Angel' },
+    { src: './page-04.webp', title: 'Love Angel Talking' },
+    { src: './page-05.webp', title: 'Love Angel Single' },
+    { src: './page-06.webp', title: 'Love Angel Couple' },
+    { src: './page-07.webp', title: 'Work Angel' },
+    { src: './page-08.webp', title: 'Money & Luck Angel' }
+];
 
   const $ = id => document.getElementById(id);
   const book = $('book'), sheet = $('turnSheet'), left = $('leftImage'), right = $('rightImage');
